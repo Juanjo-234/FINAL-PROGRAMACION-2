@@ -119,3 +119,11 @@ java -cp out Main
 ```
 
 ---
+
+IMAGEN DE REGISTRO DE UN VEHICULO DESDE LA CONSOLA:
+<img width="400" height="562" alt="image" src="https://github.com/user-attachments/assets/18dcb48d-132c-4c56-b89a-86ce2b684e9f" />
+
+IMAGEN DEL RECHAZO DE UNA VENTA POR DATOS DEL CLIENTE Y VENDEDOR INCORRECTOS:
+<img width="585" height="408" alt="image" src="https://github.com/user-attachments/assets/1d2c0e70-c04f-426c-aa20-d912d5f97ac8" />
+
+
